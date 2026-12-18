@@ -1,0 +1,53 @@
+:root {
+  --cancha-oscuro: #0f2d1e;
+  --cancha-verde: #198754;
+  --texto-base: #212529;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--texto-base);
+  background-color: #ffffff;
+}
+
+.hero-futbol {
+  background: linear-gradient(135deg, rgba(15, 45, 30, 0.92), rgba(25, 135, 84, 0.78));
+  min-height: 58vh;
+  padding: 60px 15px;
+}
+
+.shadow-futbol {
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18);
+  border-radius: 12px;
+}
+
+.card-futbol {
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-futbol:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.16);
+}
+
+@media (max-width: 768px) {
+  .hero-futbol {
+    min-height: 44vh;
+    padding: 40px 12px;
+  }
+
+  .hero-futbol h1 {
+    font-size: 2rem;
+  }
+
+  .hero-futbol .btn {
+    display: block;
+    width: 100%;
+    margin-bottom: 10px;
+  }
+}.card-futbol .card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
